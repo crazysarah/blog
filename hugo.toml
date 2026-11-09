@@ -1,0 +1,24 @@
+baseURL = "/"
+languageCode = "zh-cn"
+DefaultContentLanguage = "zh-cn"
+title = "我的博客"
+theme = "PaperMod"
+paginate = 10
+
+[params]
+  env = "production"
+  defaultTheme = "auto"
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+
+[params.homeInfoParams]
+  Title = "欢迎 👋"
+  Content = "喺度写啲生活同技术笔记。"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup.highlight]
+  style = "dracula"
+  lineNos = true
