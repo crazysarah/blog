@@ -26,9 +26,11 @@ jobs:
         # 注意：唔可以加 --minify（Hugo 0.169 minifier 对 JSON-LD 中文 UTF-8 有 bug）
         run: hugo --gc --cleanDestinationDir
 
+      - name: Install wrangler (v3, Node 20 兼容)
+        run: npm install -g wrangler@3
+
       - name: Deploy to Cloudflare Pages
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy public --project-name=blog --branch=main
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: wrangler pages deploy public --project-name=blog --branch=main
