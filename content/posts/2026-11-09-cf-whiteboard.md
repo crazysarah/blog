@@ -6,9 +6,7 @@ tags: ["Cloudflare", "項目"]
 
 用 Cloudflare Workers + Durable Objects 寫咗個**多人實時電子白板**，開個房間、把連結發出去，大家就可以一齊畫。
 
-**👉 直接用：[board.crazysarah.top](https://board.crazysarah.top/)**（房間名放喺 hash：`https://board.crazysarah.top/#房間名`，同一個 hash 就係同一塊板）
-
-源碼開放喺 GitHub：[crazysarah/cf-whiteboard](https://github.com/crazysarah/cf-whiteboard)
+源碼開放喺 GitHub：[crazysarah/cf-whiteboard](https://github.com/crazysarah/cf-whiteboard)，`wrangler deploy` 一分鐘就開到自己嗰塊板。用法：房間名放喺 hash（`https://<你的域>/#房間名`），同一個 hash 就係同一塊板。
 
 ## 點解要自己寫一個
 

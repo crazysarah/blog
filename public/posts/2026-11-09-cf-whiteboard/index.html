@@ -8,8 +8,7 @@
 <title>整咗個 Cloudflare 多人電子白板 | 我的博客</title>
 <meta name="keywords" content="Cloudflare, 項目">
 <meta name="description" content="用 Cloudflare Workers &#43; Durable Objects 寫咗個多人實時電子白板，開個房間、把連結發出去，大家就可以一齊畫。
-👉 直接用：board.crazysarah.top（房間名放喺 hash：https://board.crazysarah.top/#房間名，同一個 hash 就係同一塊板）
-源碼開放喺 GitHub：crazysarah/cf-whiteboard
+源碼開放喺 GitHub：crazysarah/cf-whiteboard，wrangler deploy 一分鐘就開到自己嗰塊板。用法：房間名放喺 hash（https://&lt;你的域&gt;/#房間名），同一個 hash 就係同一塊板。
 點解要自己寫一個
 市面嘅白板工具（Miro、Excalidrawlive 嗰啲）要麼要註冊、要麼有牆。自己寫一個：
 
@@ -88,8 +87,7 @@ WebSocket 用 Hibernation API：空房間唔佔 CPU 時間，hibernated 狀態�
   <meta property="og:site_name" content="我的博客">
   <meta property="og:title" content="整咗個 Cloudflare 多人電子白板">
   <meta property="og:description" content="用 Cloudflare Workers &#43; Durable Objects 寫咗個多人實時電子白板，開個房間、把連結發出去，大家就可以一齊畫。
-👉 直接用：board.crazysarah.top（房間名放喺 hash：https://board.crazysarah.top/#房間名，同一個 hash 就係同一塊板）
-源碼開放喺 GitHub：crazysarah/cf-whiteboard
+源碼開放喺 GitHub：crazysarah/cf-whiteboard，wrangler deploy 一分鐘就開到自己嗰塊板。用法：房間名放喺 hash（https://&lt;你的域&gt;/#房間名），同一個 hash 就係同一塊板。
 點解要自己寫一個 市面嘅白板工具（Miro、Excalidrawlive 嗰啲）要麼要註冊、要麼有牆。自己寫一個：
 零註冊：開連結就畫，房間名即開即用 一個房間 = 一個 Durable Object：DO 係全球單實例強一致，天生就啱做房間狀態 WebSocket 用 Hibernation API：空房間唔佔 CPU 時間，hibernated 狀態免費——唔使驚養個白板燒錢 筆畫歷史存 DO 內置 SQLite：每 3 筆落盤，重新打開仲喺度（上限 5000 筆，舊嘅自動清） 截圖直接貼上牆：方便貼參考圖 一邊傾一邊畫：WebRTC 語音 P2P，DO 只轉發 SDP/ICE 信令，媒體流唔過 CF——零成本 架構一句話 /room/&lt;name&gt; 路由到同名 Durable Object；WebSocket 常駐但 hibernated（唔使 CPU 時間）；歷史入 SQLite；語音走 P2P 信令通道。
 已知取捨 清空係廣播式：任何人按清空，全房清掉（undo 栈留返做後續） 坐標係視口坐標，唔同屏幕比例睇到嘅畫面比例可能唔同（縮放適配後續加） 有興趣可以直接開個房試下，或者攞源碼去 wrangler deploy 一分鐘開埋自己嗰塊板。">
@@ -104,8 +102,7 @@ WebSocket 用 Hibernation API：空房間唔佔 CPU 時間，hibernated 狀態�
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="整咗個 Cloudflare 多人電子白板">
   <meta name="twitter:description" content="用 Cloudflare Workers &#43; Durable Objects 寫咗個多人實時電子白板，開個房間、把連結發出去，大家就可以一齊畫。
-👉 直接用：board.crazysarah.top（房間名放喺 hash：https://board.crazysarah.top/#房間名，同一個 hash 就係同一塊板）
-源碼開放喺 GitHub：crazysarah/cf-whiteboard
+源碼開放喺 GitHub：crazysarah/cf-whiteboard，wrangler deploy 一分鐘就開到自己嗰塊板。用法：房間名放喺 hash（https://&lt;你的域&gt;/#房間名），同一個 hash 就係同一塊板。
 點解要自己寫一個 市面嘅白板工具（Miro、Excalidrawlive 嗰啲）要麼要註冊、要麼有牆。自己寫一個：
 零註冊：開連結就畫，房間名即開即用 一個房間 = 一個 Durable Object：DO 係全球單實例強一致，天生就啱做房間狀態 WebSocket 用 Hibernation API：空房間唔佔 CPU 時間，hibernated 狀態免費——唔使驚養個白板燒錢 筆畫歷史存 DO 內置 SQLite：每 3 筆落盤，重新打開仲喺度（上限 5000 筆，舊嘅自動清） 截圖直接貼上牆：方便貼參考圖 一邊傾一邊畫：WebRTC 語音 P2P，DO 只轉發 SDP/ICE 信令，媒體流唔過 CF——零成本 架構一句話 /room/&lt;name&gt; 路由到同名 Durable Object；WebSocket 常駐但 hibernated（唔使 CPU 時間）；歷史入 SQLite；語音走 P2P 信令通道。
 已知取捨 清空係廣播式：任何人按清空，全房清掉（undo 栈留返做後續） 坐標係視口坐標，唔同屏幕比例睇到嘅畫面比例可能唔同（縮放適配後續加） 有興趣可以直接開個房試下，或者攞源碼去 wrangler deploy 一分鐘開埋自己嗰塊板。">
@@ -137,11 +134,11 @@ WebSocket 用 Hibernation API：空房間唔佔 CPU 時間，hibernated 狀態�
   "@type": "BlogPosting",
   "headline": "整咗個 Cloudflare 多人電子白板",
   "name": "整咗個 Cloudflare 多人電子白板",
-  "description": "用 Cloudflare Workers + Durable Objects 寫咗個多人實時電子白板，開個房間、把連結發出去，大家就可以一齊畫。\n👉 直接用：board.crazysarah.top（房間名放喺 hash：https://board.crazysarah.top/#房間名，同一個 hash 就係同一塊板）\n源碼開放喺 GitHub：crazysarah/cf-whiteboard\n點解要自己寫一個 市面嘅白板工具（Miro、Excalidrawlive 嗰啲）要麼要註冊、要麼有牆。自己寫一個：\n零註冊：開連結就畫，房間名即開即用 一個房間 = 一個 Durable Object：DO 係全球單實例強一致，天生就啱做房間狀態 WebSocket 用 Hibernation API：空房間唔佔 CPU 時間，hibernated 狀態免費——唔使驚養個白板燒錢 筆畫歷史存 DO 內置 SQLite：每 3 筆落盤，重新打開仲喺度（上限 5000 筆，舊嘅自動清） 截圖直接貼上牆：方便貼參考圖 一邊傾一邊畫：WebRTC 語音 P2P，DO 只轉發 SDP/ICE 信令，媒體流唔過 CF——零成本 架構一句話 /room/\u0026lt;name\u0026gt; 路由到同名 Durable Object；WebSocket 常駐但 hibernated（唔使 CPU 時間）；歷史入 SQLite；語音走 P2P 信令通道。\n已知取捨 清空係廣播式：任何人按清空，全房清掉（undo 栈留返做後續） 坐標係視口坐標，唔同屏幕比例睇到嘅畫面比例可能唔同（縮放適配後續加） 有興趣可以直接開個房試下，或者攞源碼去 wrangler deploy 一分鐘開埋自己嗰塊板。\n",
+  "description": "用 Cloudflare Workers + Durable Objects 寫咗個多人實時電子白板，開個房間、把連結發出去，大家就可以一齊畫。\n源碼開放喺 GitHub：crazysarah/cf-whiteboard，wrangler deploy 一分鐘就開到自己嗰塊板。用法：房間名放喺 hash（https://\u0026lt;你的域\u0026gt;/#房間名），同一個 hash 就係同一塊板。\n點解要自己寫一個 市面嘅白板工具（Miro、Excalidrawlive 嗰啲）要麼要註冊、要麼有牆。自己寫一個：\n零註冊：開連結就畫，房間名即開即用 一個房間 = 一個 Durable Object：DO 係全球單實例強一致，天生就啱做房間狀態 WebSocket 用 Hibernation API：空房間唔佔 CPU 時間，hibernated 狀態免費——唔使驚養個白板燒錢 筆畫歷史存 DO 內置 SQLite：每 3 筆落盤，重新打開仲喺度（上限 5000 筆，舊嘅自動清） 截圖直接貼上牆：方便貼參考圖 一邊傾一邊畫：WebRTC 語音 P2P，DO 只轉發 SDP/ICE 信令，媒體流唔過 CF——零成本 架構一句話 /room/\u0026lt;name\u0026gt; 路由到同名 Durable Object；WebSocket 常駐但 hibernated（唔使 CPU 時間）；歷史入 SQLite；語音走 P2P 信令通道。\n已知取捨 清空係廣播式：任何人按清空，全房清掉（undo 栈留返做後續） 坐標係視口坐標，唔同屏幕比例睇到嘅畫面比例可能唔同（縮放適配後續加） 有興趣可以直接開個房試下，或者攞源碼去 wrangler deploy 一分鐘開埋自己嗰塊板。\n",
   "keywords": [
     "Cloudflare", "項目"
   ],
-  "articleBody": "用 Cloudflare Workers + Durable Objects 寫咗個多人實時電子白板，開個房間、把連結發出去，大家就可以一齊畫。\n👉 直接用：board.crazysarah.top（房間名放喺 hash：https://board.crazysarah.top/#房間名，同一個 hash 就係同一塊板）\n源碼開放喺 GitHub：crazysarah/cf-whiteboard\n點解要自己寫一個 市面嘅白板工具（Miro、Excalidrawlive 嗰啲）要麼要註冊、要麼有牆。自己寫一個：\n零註冊：開連結就畫，房間名即開即用 一個房間 = 一個 Durable Object：DO 係全球單實例強一致，天生就啱做房間狀態 WebSocket 用 Hibernation API：空房間唔佔 CPU 時間，hibernated 狀態免費——唔使驚養個白板燒錢 筆畫歷史存 DO 內置 SQLite：每 3 筆落盤，重新打開仲喺度（上限 5000 筆，舊嘅自動清） 截圖直接貼上牆：方便貼參考圖 一邊傾一邊畫：WebRTC 語音 P2P，DO 只轉發 SDP/ICE 信令，媒體流唔過 CF——零成本 架構一句話 /room/ 路由到同名 Durable Object；WebSocket 常駐但 hibernated（唔使 CPU 時間）；歷史入 SQLite；語音走 P2P 信令通道。\n已知取捨 清空係廣播式：任何人按清空，全房清掉（undo 栈留返做後續） 坐標係視口坐標，唔同屏幕比例睇到嘅畫面比例可能唔同（縮放適配後續加） 有興趣可以直接開個房試下，或者攞源碼去 wrangler deploy 一分鐘開埋自己嗰塊板。\n",
+  "articleBody": "用 Cloudflare Workers + Durable Objects 寫咗個多人實時電子白板，開個房間、把連結發出去，大家就可以一齊畫。\n源碼開放喺 GitHub：crazysarah/cf-whiteboard，wrangler deploy 一分鐘就開到自己嗰塊板。用法：房間名放喺 hash（https://\u003c你的域\u003e/#房間名），同一個 hash 就係同一塊板。\n點解要自己寫一個 市面嘅白板工具（Miro、Excalidrawlive 嗰啲）要麼要註冊、要麼有牆。自己寫一個：\n零註冊：開連結就畫，房間名即開即用 一個房間 = 一個 Durable Object：DO 係全球單實例強一致，天生就啱做房間狀態 WebSocket 用 Hibernation API：空房間唔佔 CPU 時間，hibernated 狀態免費——唔使驚養個白板燒錢 筆畫歷史存 DO 內置 SQLite：每 3 筆落盤，重新打開仲喺度（上限 5000 筆，舊嘅自動清） 截圖直接貼上牆：方便貼參考圖 一邊傾一邊畫：WebRTC 語音 P2P，DO 只轉發 SDP/ICE 信令，媒體流唔過 CF——零成本 架構一句話 /room/ 路由到同名 Durable Object；WebSocket 常駐但 hibernated（唔使 CPU 時間）；歷史入 SQLite；語音走 P2P 信令通道。\n已知取捨 清空係廣播式：任何人按清空，全房清掉（undo 栈留返做後續） 坐標係視口坐標，唔同屏幕比例睇到嘅畫面比例可能唔同（縮放適配後續加） 有興趣可以直接開個房試下，或者攞源碼去 wrangler deploy 一分鐘開埋自己嗰塊板。\n",
   "wordCount" : "67",
   "inLanguage": "zh-cn",
   "datePublished": "2026-11-09T00:00:00Z",
@@ -219,8 +216,7 @@ WebSocket 用 Hibernation API：空房間唔佔 CPU 時間，hibernated 狀態�
 </div>
   </header> 
   <div class="post-content md-content"><p>用 Cloudflare Workers + Durable Objects 寫咗個<strong>多人實時電子白板</strong>，開個房間、把連結發出去，大家就可以一齊畫。</p>
-<p><strong>👉 直接用：<a href="https://board.crazysarah.top/">board.crazysarah.top</a></strong>（房間名放喺 hash：<code>https://board.crazysarah.top/#房間名</code>，同一個 hash 就係同一塊板）</p>
-<p>源碼開放喺 GitHub：<a href="https://github.com/crazysarah/cf-whiteboard">crazysarah/cf-whiteboard</a></p>
+<p>源碼開放喺 GitHub：<a href="https://github.com/crazysarah/cf-whiteboard">crazysarah/cf-whiteboard</a>，<code>wrangler deploy</code> 一分鐘就開到自己嗰塊板。用法：房間名放喺 hash（<code>https://&lt;你的域&gt;/#房間名</code>），同一個 hash 就係同一塊板。</p>
 <h2 id="點解要自己寫一個">點解要自己寫一個<a hidden class="anchor" aria-hidden="true" href="#點解要自己寫一個">#</a></h2>
 <p>市面嘅白板工具（Miro、Excalidrawlive 嗰啲）要麼要註冊、要麼有牆。自己寫一個：</p>
 <ul>
