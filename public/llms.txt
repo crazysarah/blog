@@ -1,7 +1,0 @@
-# Crazysarah嘅技术私窦
-
-> Homelab、游戏开发、Cloudflare 与自建服务的实战笔记，粤语书面语写作。
-
-## 文章
-- [PVE 运维懒人包：两个 AI 专家帮你管 Proxmox](https://blog-8xq.pages.dev/posts/2026-12-09-pve-expert-agents/): PVE 场景的两个 AI 专家智能体介绍与使用
-- [整咗個 Cloudflare 多人電子白板](https://blog-8xq.pages.dev/posts/2026-11-09-cf-whiteboard/): Workers + Durable Objects 多人白板的架构与取舍
