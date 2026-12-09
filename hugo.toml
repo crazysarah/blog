@@ -1,7 +1,8 @@
-baseURL = "/"
+baseURL = "https://blog-8xq.pages.dev/"
 languageCode = "zh-cn"
 DefaultContentLanguage = "zh-cn"
 title = "Crazysarah嘅技术私窦"
+enableRobotsTXT = true
 theme = "PaperMod"
 paginate = 10
 
@@ -11,6 +12,11 @@ paginate = 10
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
+  description = "Crazysarah嘅技术私窦——Homelab、游戏开发、Cloudflare 与自建服务的实战笔记。"
+  keywords = ["PVE", "Homelab", "Cloudflare", "Godot", "游戏开发", "自建服务"]
+
+[author]
+  name = "Crazysarah"
 
 [params.homeInfoParams]
   Title = "欢迎 👋"
