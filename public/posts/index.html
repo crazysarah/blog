@@ -5,21 +5,21 @@
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <meta name="robots" content="index, follow">
-<title>Posts | 我的博客</title>
+<title>Posts | Crazysarah嘅技术私窦</title>
 <meta name="keywords" content="">
-<meta name="description" content="Posts - 我的博客">
+<meta name="description" content="Posts - Crazysarah嘅技术私窦">
 <meta name="author" content="">
-<link rel="canonical" href="/posts/">
+<link rel="canonical" href="https://blog-8xq.pages.dev/posts/">
 <link crossorigin="anonymous" href="/assets/css/stylesheet.95ae6e9689bd0037456375629f411acbf8ed76e0e9a7599900ad281f9526dee6.css" integrity="sha256-la5ulom9ADdFY3Vin0Eay/jtduDpp1mZAK0oH5Um3uY=" rel="preload stylesheet" as="style">
-<link rel="icon" href="/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="mask-icon" href="/safari-pinned-tab.svg">
+<link rel="icon" href="https://blog-8xq.pages.dev/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://blog-8xq.pages.dev/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://blog-8xq.pages.dev/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://blog-8xq.pages.dev/apple-touch-icon.png">
+<link rel="mask-icon" href="https://blog-8xq.pages.dev/safari-pinned-tab.svg">
 <meta name="theme-color" content="#2e2e33">
 <meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="/posts/index.xml" title="rss">
-<link rel="alternate" hreflang="zh-cn" href="/posts/">
+<link rel="alternate" type="application/rss+xml" href="https://blog-8xq.pages.dev/posts/index.xml" title="rss">
+<link rel="alternate" hreflang="zh-cn" href="https://blog-8xq.pages.dev/posts/">
 <noscript>
     <style>
         #theme-toggle,
@@ -65,14 +65,16 @@
         document.querySelector("html").dataset.theme = 'light';
     }
 
-</script><meta property="og:url" content="/posts/">
-  <meta property="og:site_name" content="我的博客">
+</script><meta property="og:url" content="https://blog-8xq.pages.dev/posts/">
+  <meta property="og:site_name" content="Crazysarah嘅技术私窦">
   <meta property="og:title" content="Posts">
+  <meta property="og:description" content="Crazysarah嘅技术私窦——Homelab、游戏开发、Cloudflare 与自建服务的实战笔记。">
   <meta property="og:locale" content="zh_cn">
   <meta property="og:type" content="website">
 
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Posts">
+  <meta name="twitter:description" content="Crazysarah嘅技术私窦——Homelab、游戏开发、Cloudflare 与自建服务的实战笔记。">
 
 
 <script type="application/ld+json">
@@ -84,7 +86,7 @@
       "@type": "ListItem",
       "position":  1 ,
       "name": "Posts",
-      "item": "/posts/"
+      "item": "https://blog-8xq.pages.dev/posts/"
     }
   ]
 }
@@ -94,7 +96,7 @@
     <header class="header">
     <nav class="header-nav">
         <div class="logo">
-            <a href="/" accesskey="h" title="我的博客 (Alt + H)">我的博客</a>
+            <a href="https://blog-8xq.pages.dev/" accesskey="h" title="Crazysarah嘅技术私窦 (Alt + H)">Crazysarah嘅技术私窦</a>
             <div class="logo-switches">
                 <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
                     <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
@@ -137,6 +139,27 @@
 
 <article class="post-entry"> 
   <header class="entry-header">
+    <h2 class="entry-hint-parent">PVE 运维懒人包：两个 AI 专家帮你管 Proxmox
+    </h2>
+  </header>
+  <div class="entry-content">
+    <p>屋企玩 Homelab 嘅人都知：PVE 好用，但每次开机房、调 LXC、查日志、做备份，都要开 WebUI 慢慢点，想改啲嘢仲要 copy 一轮命令。而家唔使喇——两个现成嘅 AI PVE 专家智能体，讲一句就帮你搞掂。
+两个专家都基于 WorkBuddy 平台运行：点下面链接会去到 WorkBuddy 嘅分享页，登入 WorkBuddy 之后就可以喺平台入面直接同智能体对话使用，唔使自己部署唔使配 API key。
+🚀 PVE 一键部署专家 啱啱装好 Proxmox，想开机房但唔想逐步跟教程？呢个专家帮你一键部署：
+讲明你要咩（“开一台 2C4G 嘅 Debian 12 跑 Docker”），佢直接帮你出好整套配置 虚拟机、LXC、存储、网络，一句口令生成 新手唔识填参数？佢会问你，问完帮你填好晒 👉 WorkBuddy 打开 PVE 一键部署专家
+🛠️ PVE 虚拟化运维专家 机器跑咗一段日子，问题就嚟：备份点排、资源点调、日志睇唔明、节点唔知点迁移。呢个专家就係你嘅 PVE 运维搭挡：
+日常巡检：资源水位、存储健康、备份状态，问一句就有 故障排查：报错贴上去，佢帮你定位 PVE 层面嘅原因同修法 运维杂务：改网络、调 LXC、迁移虚拟机，讲口令唔使手点 👉 WorkBuddy 打开 PVE 虚拟化运维专家
+点解推介呢两个 平台即用：基于 WorkBuddy 运行，分享链接点开登入就用，唔使自己搭环境 够专业：唔系泛泛而谈嘅通用 AI，係专门针对 PVE 场景调教过嘅智能体 啱 Homelab 党：家庭服务器玩家最怕唔记得参数同报错唔识解，呢两个正正补呢个位 两个专家一齐用：新机器用一键部署起好底，日常用运维专家守尾门——成个 Proxmox 生命周期都有人帮手。
+</p>
+  </div>
+  <footer class="entry-footer">
+
+<span title='2026-12-09T00:00:00+00:00'>December 9, 2026</span></footer>
+  <a class="entry-link" aria-label="post link to PVE 运维懒人包：两个 AI 专家帮你管 Proxmox" href="https://blog-8xq.pages.dev/posts/2026-12-09-pve-expert-agents/"></a>
+</article>
+
+<article class="post-entry"> 
+  <header class="entry-header">
     <h2 class="entry-hint-parent">Hello World
     </h2>
   </header>
@@ -148,7 +171,7 @@
   <footer class="entry-footer">
 
 <span title='2026-11-09T00:00:00+00:00'>November 9, 2026</span></footer>
-  <a class="entry-link" aria-label="post link to Hello World" href="/posts/hello-world/"></a>
+  <a class="entry-link" aria-label="post link to Hello World" href="https://blog-8xq.pages.dev/posts/hello-world/"></a>
 </article>
 
 <article class="post-entry"> 
@@ -167,12 +190,12 @@
   <footer class="entry-footer">
 
 <span title='2026-11-09T00:00:00+00:00'>November 9, 2026</span></footer>
-  <a class="entry-link" aria-label="post link to 整咗個 Cloudflare 多人電子白板" href="/posts/2026-11-09-cf-whiteboard/"></a>
+  <a class="entry-link" aria-label="post link to 整咗個 Cloudflare 多人電子白板" href="https://blog-8xq.pages.dev/posts/2026-11-09-cf-whiteboard/"></a>
 </article>
     </main>
     
 <footer class="footer">
-        <span>&copy; 2026 <a href="/">我的博客</a></span> · 
+        <span>&copy; 2026 <a href="https://blog-8xq.pages.dev/">Crazysarah嘅技术私窦</a></span> · 
 
     
     

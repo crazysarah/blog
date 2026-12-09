@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>項目 on 我的博客</title>
-    <link>/tags/%E9%A0%85%E7%9B%AE/</link>
-    <description>Recent content in 項目 on 我的博客</description>
+    <title>項目 on Crazysarah嘅技术私窦</title>
+    <link>https://blog-8xq.pages.dev/tags/%E9%A0%85%E7%9B%AE/</link>
+    <description>Recent content in 項目 on Crazysarah嘅技术私窦</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
     <lastBuildDate>Mon, 09 Nov 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="/tags/%E9%A0%85%E7%9B%AE/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://blog-8xq.pages.dev/tags/%E9%A0%85%E7%9B%AE/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>整咗個 Cloudflare 多人電子白板</title>
-      <link>/posts/2026-11-09-cf-whiteboard/</link>
+      <link>https://blog-8xq.pages.dev/posts/2026-11-09-cf-whiteboard/</link>
       <pubDate>Mon, 09 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>/posts/2026-11-09-cf-whiteboard/</guid>
+      <guid>https://blog-8xq.pages.dev/posts/2026-11-09-cf-whiteboard/</guid>
       <description>&lt;p&gt;用 Cloudflare Workers + Durable Objects 寫咗個&lt;strong&gt;多人實時電子白板&lt;/strong&gt;，開個房間、把連結發出去，大家就可以一齊畫。&lt;/p&gt;
 &lt;p&gt;源碼開放喺 GitHub：&lt;a href=&#34;https://github.com/crazysarah/cf-whiteboard&#34;&gt;crazysarah/cf-whiteboard&lt;/a&gt;，&lt;code&gt;wrangler deploy&lt;/code&gt; 一分鐘就開到自己嗰塊板。用法：房間名放喺 hash（&lt;code&gt;https://&amp;lt;你的域&amp;gt;/#房間名&lt;/code&gt;），同一個 hash 就係同一塊板。&lt;/p&gt;
 &lt;h2 id=&#34;點解要自己寫一個&#34;&gt;點解要自己寫一個&lt;/h2&gt;
