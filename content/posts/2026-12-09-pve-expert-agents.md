@@ -4,7 +4,9 @@ date: 2026-12-09
 tags: ["PVE", "Homelab", "AI"]
 ---
 
-屋企玩 Homelab 嘅人都知：PVE 好用，但每次开机房、调 LXC、查日志、做备份，都要开 WebUI 慢慢点，想改啲嘢仲要 copy 一轮命令。而家唔使喇——两个现成嘅 **AI PVE 专家智能体**，讲一句就帮你搞掂，免费分享畀大家。
+屋企玩 Homelab 嘅人都知：PVE 好用，但每次开机房、调 LXC、查日志、做备份，都要开 WebUI 慢慢点，想改啲嘢仲要 copy 一轮命令。而家唔使喇——两个现成嘅 **AI PVE 专家智能体**，讲一句就帮你搞掂。
+
+两个专家都基于 **WorkBuddy 平台**运行：点下面链接会去到 WorkBuddy 嘅分享页，登入 WorkBuddy 之后就可以喺平台入面直接同智能体对话使用，唔使自己部署唔使配 API key。
 
 ## 🚀 PVE 一键部署专家
 
@@ -14,7 +16,7 @@ tags: ["PVE", "Homelab", "AI"]
 - 虚拟机、LXC、存储、网络，一句口令生成
 - 新手唔识填参数？佢会问你，问完帮你填好晒
 
-👉 [立即使用 PVE 一键部署专家](https://www.workbuddy.cn/share/asset?shareCode=olKw1HcHAYnFQq6MWMJMsp&sig=QIFkPmixS9lKwfHL)
+👉 [WorkBuddy 打开 PVE 一键部署专家](https://www.workbuddy.cn/share/asset?shareCode=olKw1HcHAYnFQq6MWMJMsp&sig=QIFkPmixS9lKwfHL)
 
 ## 🛠️ PVE 虚拟化运维专家
 
@@ -24,11 +26,11 @@ tags: ["PVE", "Homelab", "AI"]
 - 故障排查：报错贴上去，佢帮你定位 PVE 层面嘅原因同修法
 - 运维杂务：改网络、调 LXC、迁移虚拟机，讲口令唔使手点
 
-👉 [立即使用 PVE 虚拟化运维专家](https://www.workbuddy.cn/share/asset?shareCode=nkiXY17BzCdEL86284QcOI&sig=r_ozS7fPVEEJ8wBP)
+👉 [WorkBuddy 打开 PVE 虚拟化运维专家](https://www.workbuddy.cn/share/asset?shareCode=nkiXY17BzCdEL86284QcOI&sig=r_ozS7fPVEEJ8wBP)
 
 ## 点解推介呢两个
 
-- **即开即用**：网页打开就用，唔使装嘢唔使配 API key
+- **平台即用**：基于 WorkBuddy 运行，分享链接点开登入就用，唔使自己搭环境
 - **够专业**：唔系泛泛而谈嘅通用 AI，係专门针对 PVE 场景调教过嘅智能体
 - **啱 Homelab 党**：家庭服务器玩家最怕唔记得参数同报错唔识解，呢两个正正补呢个位
 
