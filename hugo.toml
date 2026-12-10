@@ -24,7 +24,7 @@ url = "https://github.com/crazysarah"
 
 [params.homeInfoParams]
   Title = "欢迎 👋"
-  Content = "喺度写啲生活同技术笔记。"
+  Content = "Homelab / PVE 虚拟化 / 游戏开发 / Cloudflare 自建服务嘅实战笔记——踩过嘅坑、玩过嘅好嘢，全部写晒喺呢度。🛠️ 粤语写嘢，干货为主。"
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]

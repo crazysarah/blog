@@ -15,7 +15,7 @@ body {
 article.first-entry.home-info {
   position: relative;
   border-radius: 14px;
-  padding: 2.4em 1.6em;
+  padding: 1.5em 1.2em;
   background: linear-gradient(135deg,
     #1c2242 0%, #342658 45%, #602c6c 100%);
   box-shadow: 0 10px 30px rgba(20,20,50,.35);
@@ -35,7 +35,7 @@ article.first-entry.home-info .entry-content {
   color: #f5f0ff !important;
 }
 article.first-entry.home-info h1 {
-  font-size: 1.9em;
+  font-size: 1.5em;
   text-shadow: 0 2px 12px rgba(0,0,0,.4);
 }
 
