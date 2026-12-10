@@ -40,7 +40,8 @@ article.first-entry.home-info h1 {
 }
 
 /* 暗色模式：深空实色渐变底 */
-html.dark body {
+html.dark body,
+html[data-theme='dark'] body {
   background-color: #0a0d24 !important;
   background-image: linear-gradient(160deg,
     #0a0d24 0%,
