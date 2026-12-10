@@ -1,13 +1,12 @@
 /* Crazysarah嘅技术私窦 - 视觉增强（纯 CSS，零图片加载） */
 
-/* 全站背景：明显但有品嘅渐变色斑（亮色米蓝调） */
+/* 全站背景：实色柔和渐变（亮色：米蓝→淡紫→青绿） */
 body {
-  background-image:
-    linear-gradient(160deg,
-      rgba(90,130,220,.10) 0%,
-      rgba(150,100,200,.08) 40%,
-      rgba(70,170,150,.09) 75%,
-      rgba(240,180,90,.08) 100%);
+  background-image: linear-gradient(160deg,
+    #e7edfb 0%,
+    #f2e9fa 40%,
+    #e3f4ee 75%,
+    #fcf0dd 100%);
   background-attachment: fixed;
 }
 
@@ -39,11 +38,11 @@ article.first-entry.home-info h1 {
   text-shadow: 0 2px 12px rgba(0,0,0,.4);
 }
 
-/* 暗色模式：深空渐变底 */
+/* 暗色模式：深空实色渐变底 */
 html.dark body {
   background-image: linear-gradient(160deg,
-    rgba(60,90,180,.14) 0%,
-    rgba(120,70,170,.12) 40%,
-    rgba(50,140,120,.12) 75%,
-    rgba(180,120,60,.10) 100%);
+    #101228 0%,
+    #181231 40%,
+    #0c1f1b 75%,
+    #1e1307 100%);
 }
