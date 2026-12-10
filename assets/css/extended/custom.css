@@ -49,3 +49,11 @@ html[data-theme='dark'] body {
     #07211b 75%,
     #2a1a06 100%) !important;
 }
+
+/* Hero 卡内社交图标：白色，亮暗模式都清晰 */
+article.first-entry.home-info .social-icons a {
+  color: #f5f0ff !important;
+}
+article.first-entry.home-info .social-icons svg {
+  fill: #f5f0ff !important;
+}
