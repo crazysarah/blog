@@ -3,10 +3,10 @@
 /* 全站背景：实色柔和渐变（亮色：米蓝→淡紫→青绿） */
 body {
   background-image: linear-gradient(160deg,
-    #e7edfb 0%,
-    #f2e9fa 40%,
-    #e3f4ee 75%,
-    #fcf0dd 100%);
+    #c9dcff 0%,
+    #e0ccfa 40%,
+    #c5ecd9 75%,
+    #fbe3c0 100%);
   background-attachment: fixed;
 }
 
@@ -41,8 +41,8 @@ article.first-entry.home-info h1 {
 /* 暗色模式：深空实色渐变底 */
 html.dark body {
   background-image: linear-gradient(160deg,
-    #101228 0%,
-    #181231 40%,
-    #0c1f1b 75%,
-    #1e1307 100%);
+    #0a0d24 0%,
+    #221238 40%,
+    #07211b 75%,
+    #2a1a06 100%);
 }
