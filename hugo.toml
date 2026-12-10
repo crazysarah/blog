@@ -18,6 +18,10 @@ paginate = 10
 [author]
   name = "Crazysarah"
 
+[[params.socialIcons]]
+name = "github"
+url = "https://github.com/crazysarah"
+
 [params.homeInfoParams]
   Title = "欢迎 👋"
   Content = "喺度写啲生活同技术笔记。"
