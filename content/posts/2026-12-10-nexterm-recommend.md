@@ -1,6 +1,7 @@
 ---
 title: "服务器管理神器 Nexterm：SSH / RDP / PVE 一个面板搞掂"
 date: 2026-12-10
+weight: -1
 tags: ["PVE", "Homelab", "开源", "服务器"]
 ---
 
