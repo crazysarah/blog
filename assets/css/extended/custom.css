@@ -57,3 +57,16 @@ article.first-entry.home-info .social-icons a {
 article.first-entry.home-info .social-icons svg {
   fill: #f5f0ff !important;
 }
+
+/* Hero 卡社交图标：金橙色 + 加大 */
+article.first-entry.home-info .social-icons a {
+  color: #ffd98a !important;
+}
+article.first-entry.home-info .social-icons svg {
+  fill: #ffd98a !important;
+  width: 26px !important;
+  height: 26px !important;
+}
+article.first-entry.home-info .social-icons a {
+  padding: 6px !important;
+}
