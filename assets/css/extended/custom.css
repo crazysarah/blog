@@ -70,3 +70,12 @@ article.first-entry.home-info .social-icons svg {
 article.first-entry.home-info .social-icons a {
   padding: 6px !important;
 }
+
+/* Hero 卡：解除 320px 最小高度强制，间距收紧 */
+article.first-entry.home-info {
+  min-height: unset !important;
+}
+article.first-entry.home-info .entry-content p {
+  margin-block-start: .3em;
+  margin-block-end: .3em;
+}
