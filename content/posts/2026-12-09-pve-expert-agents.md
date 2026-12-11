@@ -1,7 +1,7 @@
 ---
 title: "PVE 运维懒人包：两个 AI 专家帮你管 Proxmox"
 date: 2026-12-09
-weight: -2
+weight: -3
 tags: ["PVE", "Homelab", "AI"]
 ---
 
