@@ -4,7 +4,7 @@ date: 2026-12-13
 tags: ["AI", "提示词", "Prompt", "方法论"]
 ---
 
-最近 AI 圈刷爆屏嘅就係「土豆姐」（Lauren Tan，@poteto）——SpaceX 旗下 Grok Bot 团队 Principal Engineer、前 Meta React Compiler 核心作者。佢喺 X 上散发嘅提示词帖 4 个月狂揽 1200 万浏览，团队靠 AI 一个月合并上万代码改动。睇完程序员鱼皮嘅讲解视频同埋一手帖子全集，我帮你拆成 7 条可以直接抄嘅心法。
+最近 AI 圈刷爆屏嘅就係「土豆姐」（Lauren Tan，@poteto）——SpaceX 旗下 Grok Bot 团队 Principal Engineer、前 Meta React Compiler 核心作者。佢喺 X 上散发嘅提示词帖 4 个月狂揽 1200 万浏览，团队靠 AI 一个月合并上万代码改动。我按佢嘅一手帖子全集（[poteto.fyi/prompts](https://poteto.fyi/prompts)）同流传嘅图文版，帮你拆成 7 条可以直接抄嘅心法。
 
 ## 1. 动手前，先让 AI 复述目标
 
@@ -82,4 +82,4 @@ earns its context window.
 
 7 条串起嚟其实係一套完整心法：**先对齐意图（1、2）→ 再放大目标（3、4）→ 管理 AI 规模（5）→ 用实证收货（6）→ 最后连规则本身都拿实证治理（7）**。记住土豆姐最反直觉嘅一句：唔好再手把手教 AI 点做嘢（塞做菜步骤），直接话畀佢知你要一盘咩味道嘅苹果派。
 
-想睇全部 39 条一手 Prompt 同出处：[poteto.fyi/prompts](https://poteto.fyi/prompts)。视频讲解：[B 站 BV1jnCJzkEvD](https://www.bilibili.com/video/BV1jnCJzkEvD/)（程序员鱼皮）。
+想睇全部 39 条一手 Prompt 同出处：[poteto.fyi/prompts](https://poteto.fyi/prompts)。
