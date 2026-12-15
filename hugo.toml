@@ -28,7 +28,7 @@ url = "https://space.bilibili.com/280627221"
 
 [params.homeInfoParams]
   Title = "欢迎 👋"
-  Content = "软硬件全栈嘅实战笔记：RK3576 离线语音硬件、Android 端侧、树莓派/香橙派、PVE Homelab、游戏开发、Cloudflare——踩过嘅坑同玩过嘅好嘢，写晒喺呢度。🛠️ 粤语写嘢，干货为主。"
+  Content = "软硬件全栈的实战笔记：RK3576 离线语音硬件、Android 端侧、树莓派/香橙派、PVE Homelab、游戏开发、Cloudflare——踩过的坑和玩过的东西，全写在这里。🛠️ 干货为主。"
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]

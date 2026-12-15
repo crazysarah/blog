@@ -1,31 +1,31 @@
 ---
-title: "整咗個 Cloudflare 多人電子白板"
+title: "搭建了一个 Cloudflare 多人电子白板"
 date: 2026-11-09
-tags: ["Cloudflare", "項目"]
+tags: ["Cloudflare", "项目"]
 ---
 
-用 Cloudflare Workers + Durable Objects 寫咗個**多人實時電子白板**，開個房間、把連結發出去，大家就可以一齊畫。
+用 Cloudflare Workers + Durable Objects 写了一个**多人实时电子白板**，开个房间、把链接发出去，大家就可以一起画。
 
-源碼開放喺 GitHub：[crazysarah/cf-whiteboard](https://github.com/crazysarah/cf-whiteboard)，`wrangler deploy` 一分鐘就開到自己嗰塊板。用法：房間名放喺 hash（`https://<你的域>/#房間名`），同一個 hash 就係同一塊板。
+源码开放在 GitHub：[crazysarah/cf-whiteboard](https://github.com/crazysarah/cf-whiteboard)，`wrangler deploy` 一分钟就能开到自己那块板。用法：房间名放在 hash（`https://<你的域>/#房间名`），同一个 hash 就是同一块板。
 
-## 點解要自己寫一個
+## 为什么要自己写一个
 
-市面嘅白板工具（Miro、Excalidrawlive 嗰啲）要麼要註冊、要麼有牆。自己寫一個：
+市面上的白板工具（Miro、Excalidrawlive 那些）要么要注册、要么有墙。自己写一个：
 
-- **零註冊**：開連結就畫，房間名即開即用
-- **一個房間 = 一個 Durable Object**：DO 係全球單實例強一致，天生就啱做房間狀態
-- **WebSocket 用 Hibernation API**：空房間唔佔 CPU 時間，hibernated 狀態免費——唔使驚養個白板燒錢
-- **筆畫歷史存 DO 內置 SQLite**：每 3 筆落盤，重新打開仲喺度（上限 5000 筆，舊嘅自動清）
-- **截圖直接貼上牆**：方便貼參考圖
-- **一邊傾一邊畫**：WebRTC 語音 P2P，DO 只轉發 SDP/ICE 信令，媒體流唔過 CF——**零成本**
+- **零注册**：开链接就画，房间名即开即用
+- **一个房间 = 一个 Durable Object**：DO 是全球单实例强一致，天生适合做房间状态
+- **WebSocket 用 Hibernation API**：空房间不占 CPU 时间，hibernated 状态免费——不用担心养个白板烧钱
+- **笔画历史存 DO 内置 SQLite**：每 3 笔落盘，重新打开还在（上限 5000 笔，旧的自动清）
+- **截图直接贴上墙**：方便贴参考图
+- **一边聊一边画**：WebRTC 语音 P2P，DO 只转发 SDP/ICE 信令，媒体流不过 CF——**零成本**
 
-## 架構一句話
+## 架构一句话
 
-`/room/<name>` 路由到同名 Durable Object；WebSocket 常駐但 hibernated（唔使 CPU 時間）；歷史入 SQLite；語音走 P2P 信令通道。
+`/room/<name>` 路由到同名 Durable Object；WebSocket 常驻但 hibernated（不占 CPU 时间）；历史入 SQLite；语音走 P2P 信令通道。
 
-## 已知取捨
+## 已知取舍
 
-- 清空係廣播式：任何人按清空，全房清掉（undo 栈留返做後續）
-- 坐標係視口坐標，唔同屏幕比例睇到嘅畫面比例可能唔同（縮放適配後續加）
+- 清空是广播式：任何人按清空，全房清掉（undo 栈留着做后续）
+- 坐标是视口坐标，不同屏幕比例看到的画面比例可能不同（缩放适配后续加）
 
-有興趣可以直接開個房試下，或者攞源碼去 `wrangler deploy` 一分鐘開埋自己嗰塊板。
+有兴趣可以直接开个房试试，或者拿源码去 `wrangler deploy` 一分钟开一块自己的板。

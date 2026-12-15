@@ -6,6 +6,6 @@
 - [SSD 代替 HBM](https://blog.crazysarah.top/posts/2026-12-15-ssd-replace-hbm/): Kimi Mooncake/UMBP「以存代算」路线拆解——同 MiniMax MFlashKV 热搜数字嘅区分
 - [土豆姐嘅 7 条顶级 AI 提示词](https://blog.crazysarah.top/posts/2026-12-13-poteto-7-prompts/): Lauren Tan (@poteto) 7 条提示词心法——复述对齐/反采访/妄想目标/学词汇/说人话/实证/规则文档审计
 - [喺 RK3576 上跑 LLM：一个烂尾项目嘅踩坑实录](https://blog.crazysarah.top/posts/2026-12-11-rk3576-llm-pitfalls/): RK3576 NPU 端侧 LLM 部署失败复盘：内存预算、token 估算失准、小模型 prompt 敏感性等踩坑
-- [服务器管理神器 Nexterm：SSH / RDP / PVE 一个面板搞掂](https://blog.crazysarah.top/posts/2026-12-10-nexterm-recommend/): 开源服务器管理面板推介，含 PVE LXC/QEMU 管理与 Docker 轻量部署
+- [服务器管理神器 Nexterm：SSH / RDP / PVE 一个面板全搞定](https://blog.crazysarah.top/posts/2026-12-10-nexterm-recommend/): 开源服务器管理面板推介，含 PVE LXC/QEMU 管理与 Docker 轻量部署
 - [PVE 运维懒人包：两个 AI 专家帮你管 Proxmox](https://blog.crazysarah.top/posts/2026-12-09-pve-expert-agents/): PVE 场景的两个 AI 专家智能体介绍与使用
 - [整咗個 Cloudflare 多人電子白板](https://blog.crazysarah.top/posts/2026-11-09-cf-whiteboard/): Workers + Durable Objects 多人白板的架构与取舍
