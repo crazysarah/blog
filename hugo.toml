@@ -12,7 +12,7 @@ paginate = 10
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
-  description = "Crazysarah嘅技术私窦——Homelab、游戏开发、Cloudflare 与自建服务的实战笔记。"
+  description = "Crazysarah嘅技术私窦——记录 Homelab 运维、Proxmox 管理、AI 工具实战、游戏开发与 Cloudflare 自建服务的第一手笔记：PVE 虚拟化踩坑、AI 提示词方法论、电子白板与小游戏开发，全部真实项目经验总结。"
   keywords = ["PVE", "Homelab", "Cloudflare", "Godot", "游戏开发", "自建服务"]
 
 [author]
