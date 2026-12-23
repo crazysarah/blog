@@ -1,2 +1,4 @@
 public/
 scripts/baidu_push.sh
+scripts/moderation.log
+scripts/.moderation_state
