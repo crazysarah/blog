@@ -36,3 +36,6 @@ url = "https://space.bilibili.com/280627221"
 [markup.highlight]
   style = "dracula"
   lineNos = true
+
+[markup.goldmark.renderer]
+  unsafe = true
