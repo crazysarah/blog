@@ -45,4 +45,4 @@ tags: ["WorkBuddy", "智能体", "PVE", "Homelab", "运维", "Cloudflare"]
 
 所有智能体跑在 WorkBuddy 平台侧，**不占你本地资源、不用配 API key**。之后这套合集还会继续扩充新的专家，老用户跟着更新就行。
 
-有问题或者想定制特定方向的专家，欢迎在评论区留言。
+有问题或者想定制特定方向的专家，欢迎在 [GitHub](https://github.com/crazysarah) 提 issue，或者先扫码体验上面免费的开发板运维专家。
