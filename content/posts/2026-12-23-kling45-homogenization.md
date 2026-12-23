@@ -10,6 +10,12 @@ tags: ["AI", "AI视频", "Kling", "可灵", "审美疲劳", "内容工业"]
 
 这不只是「看多了腻」。同质化最集中、最刺眼的，恰恰就是这类**跨界动漫打斗**；而它背后，藏着 2026 年末 AI 视频产业真正的分水岭。
 
+我把这篇的要点剪成了 38 秒数据短片（已传 B 站），可以先看片再读文：
+
+<div style="position: relative; width: 100%; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 1.5rem auto; max-width: 760px;">
+  <iframe src="https://player.bilibili.com/player.html?bvid=BV1z8USz1E5x&page=1&high_quality=1&danmaku=0&autoplay=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" scrolling="no" frameborder="no" framespacing="0" allowfullscreen="true"></iframe>
+</div>
+
 ## 先厘清：模型确实变强了，不是标题党
 
 吐槽审美疲劳之前，得承认这代能力是真涨：
