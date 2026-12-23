@@ -56,6 +56,16 @@ query($name:String!,$owner:String!){
   }
 }'''
 
+BLOCK_TOKEN_PATH = "/root/.secrets/github_block.token"  # classic PAT（user scope），仅用于 block
+
+
+def get_block_token():
+    try:
+        return open(BLOCK_TOKEN_PATH).read().strip()
+    except Exception:
+        return None
+
+
 def log(msg):
     line = f"{__import__('time').strftime('%F %T')} {msg}"
     print(line)
@@ -117,11 +127,15 @@ def main():
         if login == "crazysarah":
             log(f"  [SKIP] 不 block 自己 @{login}")
             continue
+        btoken = get_block_token()
+        if not btoken:
+            log(f"  [BLOCK-ERR] 未找到 {BLOCK_TOKEN_PATH}（classic PAT），需手动 block @{login}")
+            continue
         try:
-            gh_rest("PUT", f"/repos/{REPO}/blocks/{login}", token)
+            gh_rest("PUT", f"/user/blocks/{login}", btoken)
             log(f"  [BLOCK] 已封禁账号 @{login}")
         except Exception as e:
-            log(f"  [BLOCK-ERR] 封禁 @{login} 失败（PAT 可能无 block 权限，需手动）: {e}")
+            log(f"  [BLOCK-ERR] 封禁 @{login} 失败: {e}")
 
     open(STATE, "w").write(str(time.time()))
     log("[DONE] 本轮巡查完成")
