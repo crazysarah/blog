@@ -42,7 +42,7 @@ url = "https://space.bilibili.com/280627221"
 [params.homeInfoParams]
   Title = "欢迎 👋"
   Content = """
-<p><span style="display:inline-block; padding:3px 14px; border-radius:999px; background:rgba(120,140,160,.16); border:1px solid rgba(120,140,160,.45); font-size:.95rem;">🎮 重度游戏用户</span></p>
+<p><span style="display:inline-block; padding:3px 14px; border-radius:999px; background:rgba(120,140,160,.16); border:1px solid rgba(120,140,160,.45); font-size:.95rem;">🎮 重度Switch游戏用户</span></p>
 
 软硬件全栈的实战笔记：RK3576 离线语音硬件、Android 端侧、树莓派/香橙派、PVE Homelab、游戏开发、Cloudflare——踩过的坑和玩过的东西，全写在这里。🛠️ 干货为主。"""
 
