@@ -1,6 +1,7 @@
 ---
 title: "WorkBuddy 智能体合集：7 个运维与部署专家（含 1 个免费）"
 date: 2026-12-23
+weight: -1
 tags: ["WorkBuddy", "智能体", "PVE", "Homelab", "运维", "Cloudflare"]
 ---
 
