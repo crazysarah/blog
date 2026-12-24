@@ -81,12 +81,15 @@ def main():
     data = gh_graphql(QUERY, token, {"name": "blog", "owner": "crazysarah"})
     discussions = data["repository"]["discussions"]["nodes"]
 
-    try:
-        last_seen = float(open(STATE).read().strip())
-    except Exception:
-        last_seen = 0.0
-
     import time
+    try:
+        st = json.load(open(STATE))
+    except Exception:
+        st = {}
+    last_seen = st.get("last_seen", 0.0)
+    last_run = st.get("last_run", 0.0)
+    if time.time() - last_run < 6 * 3600:  # 节流：6小时内跳过（cron 每小时补检）
+        sys.exit(0)
     new_comments = []
     for d in discussions:
         for c in d["comments"]["nodes"]:
@@ -98,9 +101,8 @@ def main():
                 new_comments.append({"id": c["id"], "body": c["body"], "author": c["author"]["login"],
                                      "disc": d["number"], "title": d["title"], "url": d["url"]})
 
+    open(STATE, "w").write(json.dumps({"last_seen": time.time(), "last_run": time.time()}))
     if not new_comments:
-        # 无新留言也推进状态线，防止时间窗错乱
-        open(STATE, "w").write(str(time.time()))
         log("[OK] 无新留言")
         return
 
@@ -137,7 +139,6 @@ def main():
         except Exception as e:
             log(f"  [BLOCK-ERR] 封禁 @{login} 失败: {e}")
 
-    open(STATE, "w").write(str(time.time()))
     log("[DONE] 本轮巡查完成")
 
 if __name__ == "__main__":
