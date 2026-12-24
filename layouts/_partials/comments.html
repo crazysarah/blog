@@ -1,4 +1,4 @@
-{{- /* giscus 评论（存 GitHub Discussions，跟随 PaperMod 暗色切换） */ -}}
+{{- /* giscus 评论（存 GitHub Discussions，固定 GitHub Dark High Contrast 主题） */ -}}
 {{- $g := site.Params.giscus -}}
 {{- if $g.repo }}
 <div class="giscus-wrap" style="margin-top: 2.5rem;">
@@ -12,25 +12,11 @@
     data-reactions-enabled="1"
     data-emit-metadata="0"
     data-input-position="top"
-    data-theme="preferred_color_scheme"
+    data-theme="dark_high_contrast"
     data-lang="zh-CN"
     data-loading="lazy"
     crossorigin="anonymous"
     async>
   </script>
 </div>
-<script>
-  // 同步 PaperMod 明暗切换到 giscus iframe
-  (function () {
-    const sendTheme = () => {
-      const theme = document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
-      const frame = document.querySelector('iframe.giscus-frame');
-      if (frame) {
-        frame.contentWindow.postMessage({ giscus: { setConfig: { theme: theme } } }, 'https://giscus.app');
-      }
-    };
-    const observer = new MutationObserver(sendTheme);
-    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
-  })();
-</script>
 {{- end }}
